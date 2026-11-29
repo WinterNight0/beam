@@ -453,7 +453,7 @@ which feature in [docs/parity.md](docs/parity.md).
 ## Contributors
 
 beam is maintained by [WinterNight0](https://github.com/WinterNight0), with
-the help of the people who have contributed to it.
+the help of the people listed in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
 ## Licence
 

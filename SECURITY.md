@@ -143,7 +143,18 @@ These are accepted on purpose, with their reasons, in
 
 ## 7. Vulnerability status
 
-### Latest check: 2026-11-12 (`cargo audit`, 700 crates), for 0.1.0
+### Latest check: 2026-11-29 (`cargo audit`, 700 crates)
+
+The weekly audit of 2026-11-23 failed on both repositories with one new
+advisory.
+
+| Checked | Result |
+|---|---|
+| RUSTSEC-2026-0592, `url` 2.5.8: stack overflow in `Url::origin()` on nested `blob:` URLs | **Fixed**: 2.5.9 (with `form_urlencoded` 1.2.3), a lockfile-only update. Reached through iroh and port mapping (`igd-next`, `attohttpc`); beam does not call `Url::origin()` itself. |
+| RUSTSEC-2026-0386, `tokio` 1.53.1: `AsyncFd::new` and related constructors violate I/O safety (unsound, a new warning) | **Fixed**: 1.53.3, a lockfile-only update. |
+| Everything else | No vulnerabilities, and the same 11 warnings as on 2026-11-12. |
+
+### Previous check: 2026-11-12 (`cargo audit`, 700 crates), for 0.1.0
 
 | Checked | Result |
 |---|---|
